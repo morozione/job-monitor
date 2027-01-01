@@ -119,7 +119,9 @@
   },
   "seen_lever_ids": [],
   "seen_breezy_ids": [],
-  "seen_wwr_ids": [],
+  "seen_wwr_ids": [
+    "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  ],
   "seen_remoteok_ids": [
     "1130663",
     "1131226",
